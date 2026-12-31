@@ -8,7 +8,7 @@ st.set_page_config(
     initial_sidebar_state="collapsed",
 )
 
-API_URL = "http://my-backend-model:8000/predict"
+API_URL = "http://127.0.0.1:8000/predict"
 
 # ---------------- STYLE ----------------
 st.markdown("""
